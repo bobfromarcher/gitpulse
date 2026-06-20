@@ -1,0 +1,34 @@
+{
+  "name": "gitpulse-cli",
+  "version": "1.0.0",
+  "description": "A one-screen health report for any git repository — commit cadence, hot files, contributors, language mix and TODO markers. Zero dependencies.",
+  "bin": {
+    "gitpulse": "bin/gitpulse.js"
+  },
+  "scripts": {
+    "test": "node test/test.js",
+    "start": "node bin/gitpulse.js"
+  },
+  "keywords": [
+    "git", "cli", "stats", "dashboard", "repository", "health",
+    "sparkline", "contributors", "zero-dependency", "devtools"
+  ],
+  "author": "bobfromarcher",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bobfromarcher/gitpulse.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bobfromarcher/gitpulse/issues"
+  },
+  "homepage": "https://github.com/bobfromarcher/gitpulse#readme",
+  "engines": {
+    "node": ">=16"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ]
+}
