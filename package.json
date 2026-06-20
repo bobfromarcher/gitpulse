@@ -1,8 +1,8 @@
 {
   "name": "@bobfromarcher/gitpulse",
   "publishConfig": { "access": "public" },
-  "version": "1.0.0",
-  "description": "A one-screen health report for any git repository — commit cadence, hot files, contributors, language mix and TODO markers. Zero dependencies.",
+  "version": "1.0.1",
+  "description": "A one-screen health report for any git repository - commit cadence, hot files, contributors, language mix and TODO markers. Zero dependencies.",
   "bin": {
     "gitpulse": "bin/gitpulse.js"
   },

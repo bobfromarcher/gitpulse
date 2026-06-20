@@ -1,0 +1,37 @@
+<svg width="424" height="522" viewBox="0 0 424 522" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" role="img" aria-label="Terminal demo: gitpulse">
+<style>
+.ln{opacity:0;animation:rise .32s ease forwards}
+@keyframes rise{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cur{animation:blink 1.1s step-end infinite}
+</style>
+<rect x="0" y="0" width="424" height="522" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x="0" y="0" width="424" height="32" rx="10" fill="#161b22"/>
+<rect x="0" y="20" width="424" height="12" fill="#161b22"/>
+<circle cx="18" cy="16" r="5" fill="#ff5f56"/><circle cx="36" cy="16" r="5" fill="#ffbd2e"/><circle cx="54" cy="16" r="5" fill="#27c93f"/>
+<text x="212" y="20" fill="#7d8590" text-anchor="middle" font-size="12">gitpulse</text>
+<text xml:space="preserve" x="18" y="69"><tspan fill="#3fb950">$ </tspan><tspan fill="#e6edf3">gitpulse</tspan></text>
+<rect class="cur" x="103.3" y="57.0" width="7.5" height="15" fill="#c9d1d9"/>
+<text class="ln" xml:space="preserve" x="18" y="88" fill="#39c5cf" style="animation-delay:0.35s">  ● gitpulse  demorepo (master)</text>
+<text class="ln" xml:space="preserve" x="18" y="107" fill="#c9d1d9" style="animation-delay:0.47s">  ──────────────────────────────────────────────</text>
+<text class="ln" xml:space="preserve" x="18" y="126" fill="#c9d1d9" style="animation-delay:0.59s">  commits 11   span 2026-05-02 → 2026-06-01</text>
+<text class="ln" xml:space="preserve" x="18" y="145" fill="#c9d1d9" style="animation-delay:0.71s"> </text>
+<text class="ln" xml:space="preserve" x="18" y="164" fill="#c9d1d9" style="animation-delay:0.83s">  Activity (last 16 weeks · 11 commits in 60d)</text>
+<text class="ln" xml:space="preserve" x="18" y="183" fill="#c9d1d9" style="animation-delay:0.95s">    ▁▁▁▁▁▁▁▁▁█▆▆▆▃▁▃  max 3/wk</text>
+<text class="ln" xml:space="preserve" x="18" y="202" fill="#c9d1d9" style="animation-delay:1.07s"> </text>
+<text class="ln" xml:space="preserve" x="18" y="221" fill="#c9d1d9" style="animation-delay:1.19s">  Top contributors</text>
+<text class="ln" xml:space="preserve" x="18" y="240" fill="#c9d1d9" style="animation-delay:1.31s">    ████████████   11 Ada Stone</text>
+<text class="ln" xml:space="preserve" x="18" y="259" fill="#c9d1d9" style="animation-delay:1.43s"> </text>
+<text class="ln" xml:space="preserve" x="18" y="278" fill="#c9d1d9" style="animation-delay:1.55s">  Hottest files (commits touching)</text>
+<text class="ln" xml:space="preserve" x="18" y="297" fill="#c9d1d9" style="animation-delay:1.67s">    ████████████    4 src/index.js</text>
+<text class="ln" xml:space="preserve" x="18" y="316" fill="#c9d1d9" style="animation-delay:1.79s">    ██████░░░░░░    2 src/cli.js</text>
+<text class="ln" xml:space="preserve" x="18" y="335" fill="#c9d1d9" style="animation-delay:1.91s">    ██████░░░░░░    2 src/parse.js</text>
+<text class="ln" xml:space="preserve" x="18" y="354" fill="#c9d1d9" style="animation-delay:2.03s">    ███░░░░░░░░░    1 src/color.js</text>
+<text class="ln" xml:space="preserve" x="18" y="373" fill="#c9d1d9" style="animation-delay:2.15s">    ███░░░░░░░░░    1 README.md</text>
+<text class="ln" xml:space="preserve" x="18" y="392" fill="#c9d1d9" style="animation-delay:2.27s"> </text>
+<text class="ln" xml:space="preserve" x="18" y="411" fill="#c9d1d9" style="animation-delay:2.39s">  Languages (5 tracked files)</text>
+<text class="ln" xml:space="preserve" x="18" y="430" fill="#c9d1d9" style="animation-delay:2.51s">    ██████████░░    4 .js</text>
+<text class="ln" xml:space="preserve" x="18" y="449" fill="#c9d1d9" style="animation-delay:2.63s">    ██░░░░░░░░░░    1 .md</text>
+<text class="ln" xml:space="preserve" x="18" y="468" fill="#c9d1d9" style="animation-delay:2.75s"> </text>
+<text class="ln" xml:space="preserve" x="18" y="487" fill="#c9d1d9" style="animation-delay:2.87s">  Markers  2 (TODO 1 · FIXME 1 · HACK 0 · XXX 0)</text>
+</svg>

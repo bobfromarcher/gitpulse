@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 /*
- * gitpulse — a one-screen health report for any git repository.
+ * gitpulse - a one-screen health report for any git repository.
  * Zero dependencies. Zero AI. Pure Node + git.
  */
 const { execFileSync } = require('child_process');
@@ -194,7 +194,7 @@ function renderTerminal(d) {
   const m = d.markers;
   const mt = m.TODO + m.FIXME + m.HACK + m.XXX;
   L.push(
-    `  ${bold('Markers')}  ${mt === 0 ? green('none 🎉') : `${red(mt)} ${dim(`(TODO ${m.TODO} · FIXME ${m.FIXME} · HACK ${m.HACK} · XXX ${m.XXX})`)}`}`
+    `  ${bold('Markers')}  ${mt === 0 ? green('none') : `${red(mt)} ${dim(`(TODO ${m.TODO} · FIXME ${m.FIXME} · HACK ${m.HACK} · XXX ${m.XXX})`)}`}`
   );
   if (d.stale.length) {
     L.push('');
@@ -208,7 +208,7 @@ function renderTerminal(d) {
 
 function renderMarkdown(d) {
   const L = [];
-  L.push(`# gitpulse — ${d.meta.name}`);
+  L.push(`# gitpulse - ${d.meta.name}`);
   L.push('');
   L.push(`- **Branch:** ${d.meta.branch}`);
   L.push(`- **Total commits:** ${d.meta.totalCommits}`);
@@ -263,7 +263,7 @@ function parseArgs(argv) {
 }
 
 const HELP = `
-gitpulse — a one-screen health report for any git repository.
+gitpulse - a one-screen health report for any git repository.
 
 Usage:
   gitpulse [path] [options]
