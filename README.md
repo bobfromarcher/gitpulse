@@ -36,13 +36,13 @@ project is, and how much technical debt is hiding in `TODO`/`FIXME` markers.
 ## Install
 
 ```bash
-npm install -g gitpulse-cli
+npm install -g @bobfromarcher/gitpulse
 ```
 
 Or run it without installing:
 
 ```bash
-npx gitpulse-cli
+npx @bobfromarcher/gitpulse
 ```
 
 There is nothing to configure and nothing to download at runtime — the whole
