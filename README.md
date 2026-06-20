@@ -1,5 +1,10 @@
 # gitpulse
 
+[![npm](https://img.shields.io/npm/v/@bobfromarcher/gitpulse?color=cb3837&logo=npm)](https://www.npmjs.com/package/@bobfromarcher/gitpulse)
+[![CI](https://github.com/bobfromarcher/gitpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/bobfromarcher/gitpulse/actions/workflows/ci.yml)
+[![license](https://img.shields.io/npm/l/@bobfromarcher/gitpulse?color=blue)](LICENSE)
+[![zero deps](https://img.shields.io/badge/dependencies-0-success)](package.json)
+
 > A one-screen health report for any git repository — commit cadence, hot files, contributors, language mix and TODO markers. **Zero dependencies. Zero AI.** Just Node + git.
 
 `cd` into any repo, run one command, and get an at-a-glance pulse of where the
